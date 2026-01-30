@@ -514,7 +514,7 @@ html {
 
 /* Mobile */
 @media only screen and (min-width: 0rem) {
-    #hero-2436 {
+    #landing {
       min-height: 100vh;
       padding: var(--sectionPadding);
       padding-top: clamp(13.75rem, 45vw, 29.6875rem);
@@ -525,7 +525,7 @@ html {
       position: relative;
       z-index: 1;
     }
-    #hero-2436:before {
+    #landing:before {
       content: '';
       width: 100%;
       height: 85%;
@@ -537,7 +537,7 @@ html {
       left: 0;
       z-index: -1;
     }
-    #hero-2436:after {
+    #landing:after {
       content: '';
       width: 100%;
       height: 35%;
@@ -549,7 +549,7 @@ html {
       left: 0;
       z-index: -1;
     }
-    #hero-2436 .cs-container {
+    #landing .cs-container {
       width: 100%;
       max-width: 80rem;
       margin: 0 auto;
@@ -558,7 +558,7 @@ html {
       align-items: center;
       gap: clamp(3rem, 8vw, 8rem);
     }
-    #hero-2436 .cs-container:before {
+    #landing .cs-container:before {
       content: '';
       width: 100%;
       height: 100%;
@@ -570,7 +570,7 @@ html {
       left: 0;
       z-index: -1;
     }
-    #hero-2436 .cs-content {
+    #landing .cs-content {
       text-align: center;
       width: 100%;
       box-sizing: border-box;
@@ -580,30 +580,30 @@ html {
       row-gap: 1rem;
       column-gap: clamp(4rem, 10vw, 6.25rem);
     }
-    #hero-2436 .cs-flex {
+    #landing .cs-flex {
       text-align: inherit;
       display: flex;
       flex-direction: column;
       align-items: center;
     }
-    #hero-2436 .cs-flex2 {
+    #landing .cs-flex2 {
       max-width: 33.75rem;
     }
-    #hero-2436 .cs-topper {
+    #landing .cs-topper {
       color: var(--secondary);
     }
-    #hero-2436 .cs-title {
+    #landing .cs-title {
       font-size: clamp(2.4375rem, 6vw, 3.8125rem);
       margin-bottom: 0;
       max-width: 15ch;
       color: var(--bodyTextColorWhite);
     }
-    #hero-2436 .cs-text {
+    #landing .cs-text {
       font-size: clamp(1rem, 2vw, 1.25rem);
       color: var(--bodyTextColorWhite);
       margin-bottom: 2rem;
     }
-    #hero-2436 .cs-button-solid {
+    #landing .cs-button-solid {
       font-size: 1rem;
       font-weight: 700;
       /* 46px - 56px */
@@ -619,7 +619,7 @@ html {
       position: relative;
       z-index: 1;
     }
-    #hero-2436 .cs-button-solid:before {
+    #landing .cs-button-solid:before {
       content: "";
       width: 0%;
       height: 100%;
@@ -631,15 +631,15 @@ html {
       z-index: -1;
       transition: width 0.3s;
     }
-    #hero-2436 .cs-button-solid:hover:before {
+    #landing .cs-button-solid:hover:before {
       width: 100%;
     }
-    #hero-2436 .cs-logo-feature {
+    #landing .cs-logo-feature {
       width: 100%;
       height: auto;
       display: block;
     }
-    #hero-2436 .cs-background {
+    #landing .cs-background {
       width: 100%;
       height: 100%;
       display: block;
@@ -649,7 +649,7 @@ html {
       object-fit: cover;
       z-index: -2;
     }
-    #hero-2436 .cs-background img {
+    #landing .cs-background img {
       width: 100%;
       height: 100%;
       display: block;
@@ -662,15 +662,15 @@ html {
   }
   /* Desktop - 1024px */
   @media only screen and (min-width: 64rem) {
-    #hero-2436 .cs-content {
+    #landing .cs-content {
       flex-direction: row;
       justify-content: space-between;
     }
-    #hero-2436 .cs-flex {
+    #landing .cs-flex {
       text-align: left;
       align-items: flex-start;
     }
-    #hero-2436 .cs-flex2 {
+    #landing .cs-flex2 {
       max-width: 26.0625rem;
     }
   }
@@ -681,12 +681,12 @@ html {
 
 /* Mobile - 360px */
 @media only screen and (min-width: 0rem) {
-    #RPsbs-1593,
-    #RPsbsr-1593 {
+    #about,
+    #about2 {
       padding: var(--sectionPadding);
     }
-    #RPsbs-1593 .cs-container,
-    #RPsbsr-1593 .cs-container {
+    #about .cs-container,
+    #about2 .cs-container {
       width: 100%;
       /* changes to 1280px at desktop */
       max-width: 34.375rem;
@@ -697,8 +697,8 @@ html {
       /* 48px - 64px */
       gap: clamp(3rem, 6vw, 4rem);
     }
-    #RPsbs-1593 .cs-content,
-    #RPsbsr-1593 .cs-content {
+    #about .cs-content,
+    #about2 .cs-content {
       /* set text align to left if content needs to be left aligned */
       text-align: left;
       width: 100%;
@@ -708,16 +708,16 @@ html {
       /* centers content horizontally, set to flex-start to left align */
       align-items: flex-start;
     }
-    #RPsbs-1593 .cs-text,
-    #RPsbsr-1593 .cs-text {
+    #about .cs-text,
+    #about2 .cs-text {
       margin-bottom: 1rem;
     }
-    #RPsbs-1593 .cs-text:last-of-type,
-    #RPsbsr-1593 .cs-text:last-of-type {
+    #about .cs-text:last-of-type,
+    #about2 .cs-text:last-of-type {
       margin-bottom: 2rem;
     }
-    #RPsbs-1593 .cs-button-solid,
-    #RPsbsr-1593 .cs-button-solid {
+    #about .cs-button-solid,
+    #about2 .cs-button-solid {
       font-size: 1rem;
       /* 46px - 56px */
       line-height: clamp(2.875rem, 5.5vw, 3.5rem);
@@ -735,8 +735,8 @@ html {
       /* prevents padding from adding to the width */
       box-sizing: border-box;
     }
-    #RPsbs-1593 .cs-button-solid:before,
-    #RPsbsr-1593 .cs-button-solid:before {
+    #about .cs-button-solid:before,
+    #about2 .cs-button-solid:before {
       content: '';
       position: absolute;
       height: 100%;
@@ -748,12 +748,12 @@ html {
       z-index: -1;
       transition: width .3s;
     }
-    #RPsbs-1593 .cs-button-solid:hover:before,
-    #RPsbsr-1593 .cs-button-solid:hover:before {
+    #about .cs-button-solid:hover:before,
+    #about2 .cs-button-solid:hover:before {
       width: 100%;
     }
-    #RPsbs-1593 .cs-image-group,
-    #RPsbsr-1593 .cs-image-group {
+    #about .cs-image-group,
+    #about2 .cs-image-group {
       /* scales the whole group based on the view width size and stop when that vales equals .745em, resets at desktop */
       font-size: min(1.959vw, .745em);
       width: 39.375em;
@@ -763,12 +763,12 @@ html {
       position: relative;
       z-index: 1;
     }
-    #RPsbs-1593 .cs-picture,
-    #RPsbsr-1593 .cs-picture {
+    #about .cs-picture,
+    #about2 .cs-picture {
       position: absolute;
     }
-    #RPsbs-1593 .cs-picture img,
-    #RPsbsr-1593 .cs-picture img {
+    #about .cs-picture img,
+    #about2 .cs-picture img {
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -776,8 +776,8 @@ html {
       top: 0;
       left: 0;
     }
-    #RPsbs-1593 .cs-picture1,
-    #RPsbsr-1593 .cs-picture1 {
+    #about .cs-picture1,
+    #about2 .cs-picture1 {
       /* the percentage heights allow them to be responsive to the height of the parent cs-image-group. On desktop, when the felxbox is set to aling-items: stretch, the cs-image group will stretch to fill the height of the parent container. So when you add more content to the cs-content group and make it taller, the cs-image group will get taller with it and every image will stretch with the parent, making this entire group responsive to the changing amounts of content next to it */
       width: 25.8125em;
       height: 79.617834%;
@@ -785,8 +785,8 @@ html {
       left: 0;
       z-index: -1;
     }
-    #RPsbs-1593 .cs-picture2,
-    #RPsbsr-1593 .cs-picture2 {
+    #about .cs-picture2,
+    #about2 .cs-picture2 {
       width: 25.8125em;
       height: 44.585987%;
       bottom: 0;
@@ -796,22 +796,22 @@ html {
   }
   /* Tablet - 768px */
   @media only screen and (min-width: 48rem) {
-    #RPsbs-1593 .cs-container,
-    #RPsbsr-1593 .cs-container {
+    #about .cs-container,
+    #about2 .cs-container {
       max-width: 80rem;
       flex-direction: row;
       justify-content: space-between;
       align-items: stretch;
     }
-    #RPsbs-1593 .cs-content,
-    #RPsbsr-1593 .cs-content {
+    #about .cs-content,
+    #about2 .cs-content {
       /* this padding sets a minimum gap between the top and bottom of the content div and the top and bottom of the cs-image-group */
       padding: 3.75rem 0;
       /* while the cs-image-group will stretch to fill the height of the parent, this property will ensure that the cs-content group aligns itse;f in the center of the parent div instead of stretching */
       align-self: center;
     }
-    #RPsbs-1593 .cs-image-group,
-    #RPsbsr-1593 .cs-image-group {
+    #about .cs-image-group,
+    #about2 .cs-image-group {
       font-size: min(1.2vw, 1em);
       flex: none;
     }
@@ -823,21 +823,21 @@ html {
   
   /* Mobile - 360px */
   @media only screen and (min-width: 0rem) {
-    #RPsbsr-1593 {
+    #about2 {
       background-color: #f7f7f7;
     }
-    #RPsbsr-1593 .cs-picture1 {
+    #about2 .cs-picture1 {
       left: auto;
       right: 0;
     }
-    #RPsbsr-1593 .cs-picture2 {
+    #about2 .cs-picture2 {
       right: auto;
       left: 0;
     }
   }
   /* Tablet - 768px */
   @media only screen and (min-width: 48rem) {
-    #RPsbsr-1593 .cs-image-group {
+    #about2 .cs-image-group {
       /* sends it to the right in the 2nd position */
       order: 2;
     }
@@ -849,11 +849,11 @@ html {
 
 /* Mobile - 360px */
 @media only screen and (min-width: 0rem) {
-    #services-2426 {
+    #work {
       padding: var(--sectionPadding);
       background-color: #030711;
     }
-    #services-2426 .cs-container {
+    #work .cs-container {
       width: 100%;
       /* changes to 1280px at tablet */
       max-width: 26.25rem;
@@ -864,7 +864,7 @@ html {
       /* 48px - 64px */
       gap: clamp(3rem, 6vw, 4rem);
     }
-    #services-2426 .cs-content {
+    #work .cs-content {
       /* set text align to left if content needs to be left aligned */
       text-align: center;
       width: 100%;
@@ -873,18 +873,18 @@ html {
       /* centers content horizontally, set to flex-start to left align */
       align-items: center;
     }
-    #services-2426 .cs-title {
+    #work .cs-title {
       width: 100%;
       max-width: 100%;
       margin: 0;
       color: var(--bodyTextColorWhite);
     }
-    #services-2426 .cs-text {
+    #work .cs-text {
       margin-top: 1rem;
       color: var(--bodyTextColorWhite);
       opacity: 0.8;
     }
-    #services-2426 .cs-card-group {
+    #work .cs-card-group {
       width: 100%;
       margin: 0;
       padding: 0;
@@ -893,7 +893,7 @@ html {
       /* 16px - 20px */
       gap: clamp(1rem, 1.9vw, 1.25rem);
     }
-    #services-2426 .cs-item {
+    #work .cs-item {
       list-style: none;
       width: 100%;
       grid-column: span 12;
@@ -903,10 +903,10 @@ html {
       position: relative;
       z-index: 1;
     }
-    #services-2426 .cs-item:hover .cs-border {
+    #work .cs-item:hover .cs-border {
       opacity: 1;
     }
-    #services-2426 .cs-link {
+    #work .cs-link {
       width: 100%;
       height: 100%;
       text-decoration: none;
@@ -919,14 +919,14 @@ html {
       position: relative;
       z-index: 2;
     }
-    #services-2426 .cs-picture {
+    #work .cs-picture {
       width: 100%;
       height: 100vw;
       max-height: 26.25rem;
       display: block;
       position: relative;
     }
-    #services-2426 .cs-picture img {
+    #work .cs-picture img {
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -934,7 +934,7 @@ html {
       top: 0;
       left: 0;
     }
-    #services-2426 .cs-h3 {
+    #work .cs-h3 {
       font-size: 1.25rem;
       line-height: 1.2em;
       text-align: center;
@@ -943,7 +943,7 @@ html {
       color: var(--bodyTextColorWhite);
       transition: color 0.3s;
     }
-    #services-2426 .cs-item-text {
+    #work .cs-item-text {
       font-size: 1rem;
       line-height: 1.5em;
       text-align: center;
@@ -951,7 +951,7 @@ html {
       color: var(--bodyTextColorWhite);
       opacity: 0.8;
     }
-    #services-2426 .cs-border {
+    #work .cs-border {
       width: 100%;
       height: 100%;
       opacity: 0;
@@ -961,7 +961,7 @@ html {
       z-index: -1;
       transition: opacity 0.3s;
     }
-    #services-2426 .cs-border:before {
+    #work .cs-border:before {
       content: '';
       opacity: 1;
       display: block;
@@ -970,7 +970,7 @@ html {
       left: 0;
       z-index: -1;
     }
-    #services-2426 .cs-border:after {
+    #work .cs-border:after {
       content: '';
       opacity: 1;
       display: block;
@@ -979,27 +979,25 @@ html {
       left: 0;
       z-index: -1;
     }
-    #services-2426 .cs-border1 {
-      /* top left border */
-    }
-    #services-2426 .cs-border1:before {
+
+    #work .cs-border1:before {
       width: 100%;
       height: 1px;
       background: linear-gradient(to right, var(--primary) 0%, rgba(0, 0, 0, 0) 78%);
     }
-    #services-2426 .cs-border1:after {
+    #work .cs-border1:after {
       width: 1px;
       height: 100%;
       background: linear-gradient(to bottom, var(--primary) 0%, rgba(0, 0, 0, 0) 78%);
     }
-    #services-2426 .cs-border2:before {
+    #work .cs-border2:before {
       width: 100%;
       height: 1px;
       background: linear-gradient(to right, rgba(0, 0, 0, 0) 22%, var(--primary) 100%);
       top: auto;
       bottom: 0;
     }
-    #services-2426 .cs-border2:after {
+    #work .cs-border2:after {
       width: 1px;
       height: 100%;
       background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 22%, var(--primary) 100%);
@@ -1009,23 +1007,23 @@ html {
   }
   /* Tablet - 768px */
   @media only screen and (min-width: 48rem) {
-    #services-2426 .cs-container {
+    #work .cs-container {
       max-width: 80rem;
     }
-    #services-2426 .cs-item {
+    #work .cs-item {
       grid-column: span 4;
     }
-    #services-2426 .cs-link {
+    #work .cs-link {
       /* 12px - 20px */
       padding: clamp(0.75rem, 1.5vw, 1.25rem);
     }
   }
   /* Desktop - 1024px */
   @media only screen and (min-width: 64rem) {
-    #services-2426 .cs-item:hover:before {
+    #work .cs-item:hover:before {
       opacity: 1;
     }
-    #services-2426 .cs-item:hover .cs-h3 {
+    #work .cs-item:hover .cs-h3 {
       color: var(--secondary);
     }
   }
@@ -1036,12 +1034,12 @@ html {
 <--- -------------------------- -*/
 /* Mobile - 360px */
 @media only screen and (min-width: 0rem) {
-    #gallery-2442 {
+    #visuals {
       padding: var(--sectionPadding);
       background-color: #040710;
       position: relative;
     }
-    #gallery-2442 .cs-container {
+    #visuals .cs-container {
       width: 100%;
       max-width: 80rem;
       margin: auto;
@@ -1051,7 +1049,7 @@ html {
       /* 48px - 64px */
       gap: clamp(3rem, 6vw, 4rem);
     }
-    #gallery-2442 .cs-content {
+    #visuals .cs-content {
       /* set text align to left if content needs to be left aligned */
       text-align: center;
       width: 100%;
@@ -1060,12 +1058,12 @@ html {
       /* centers content horizontally, set to flex-start to left align */
       align-items: center;
     }
-    #gallery-2442 .cs-title {
+    #visuals .cs-title {
       max-width: 28ch;
       margin: 0;
       color: var(--bodyTextColorWhite);
     }
-    #gallery-2442 .cs-image-group {
+    #visuals .cs-image-group {
       width: 100%;
       margin: 0;
       padding: 0;
@@ -1076,27 +1074,27 @@ html {
       /* 8px - 20px */
       gap: clamp(0.5rem, 2vw, 1.25rem);
     }
-    #gallery-2442 .cs-picture-wrapper {
+    #visuals .cs-picture-wrapper {
       width: 100%;
       height: auto;
     }
-    #gallery-2442 .cs-picture-wrapper:hover .cs-info {
+    #visuals .cs-picture-wrapper:hover .cs-info {
       opacity: 1;
       bottom: 1.5rem;
     }
-    #gallery-2442 .cs-picture {
+    #visuals .cs-picture {
       width: 100%;
       height: auto;
       display: block;
       position: relative;
     }
-    #gallery-2442 .cs-picture img {
+    #visuals .cs-picture img {
       width: 100%;
       height: auto;
       object-fit: cover;
       display: block;
     }
-    #gallery-2442 .cs-info {
+    #visuals .cs-info {
       /* padding is done in ems so the content doesn't get squished on smaller devices */
       padding: 1.5em 2em;
       background-color: rgba(3, 7, 17, 0.3);
@@ -1110,7 +1108,7 @@ html {
       transition: opacity 0.3s, bottom 0.3s;
       backdrop-filter: blur(11px);
     }
-    #gallery-2442 .cs-border {
+    #visuals .cs-border {
       width: 100%;
       height: 100%;
       position: absolute;
@@ -1118,7 +1116,7 @@ html {
       left: 0;
       z-index: -1;
     }
-    #gallery-2442 .cs-border:before {
+    #visuals .cs-border:before {
       content: "";
       opacity: 1;
       display: block;
@@ -1127,7 +1125,7 @@ html {
       left: 0;
       z-index: -1;
     }
-    #gallery-2442 .cs-border:after {
+    #visuals .cs-border:after {
       content: "";
       opacity: 1;
       display: block;
@@ -1136,34 +1134,34 @@ html {
       left: 0;
       z-index: -1;
     }
-    #gallery-2442 .cs-border1 {
+    #visuals .cs-border1 {
       /* top left border */
     }
-    #gallery-2442 .cs-border1:before {
+    #visuals .cs-border1:before {
       width: 100%;
       height: 1px;
       background: linear-gradient(to right, #d53232 0%, rgba(0, 0, 0, 0) 78%);
     }
-    #gallery-2442 .cs-border1:after {
+    #visuals .cs-border1:after {
       width: 1px;
       height: 100%;
       background: linear-gradient(to bottom, #d53232 0%, rgba(0, 0, 0, 0) 78%);
     }
-    #gallery-2442 .cs-border2:before {
+    #visuals .cs-border2:before {
       width: 100%;
       height: 1px;
       background: linear-gradient(to right, rgba(0, 0, 0, 0) 22%, #d53232 100%);
       top: auto;
       bottom: 0;
     }
-    #gallery-2442 .cs-border2:after {
+    #visuals .cs-border2:after {
       width: 1px;
       height: 100%;
       background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 22%, #d53232 100%);
       right: 0;
       left: auto;
     }
-    #gallery-2442 .cs-h3 {
+    #visuals .cs-h3 {
       font-size: 1.25rem;
       font-weight: 700;
       line-height: 1.2em;
@@ -1171,7 +1169,7 @@ html {
       margin: 0;
       color: var(--bodyTextColorWhite);
     }
-    #gallery-2442 .cs-button-solid {
+    #visuals .cs-button-solid {
       font-size: 1rem;
       font-weight: 700;
       /* 46px - 56px */
@@ -1190,7 +1188,7 @@ html {
       position: relative;
       z-index: 1;
     }
-    #gallery-2442 .cs-button-solid:before {
+    #visuals .cs-button-solid:before {
       content: "";
       width: 0%;
       height: 100%;
@@ -1203,79 +1201,82 @@ html {
       z-index: -1;
       transition: width 0.3s;
     }
-    #gallery-2442 .cs-button-solid:hover:before {
+    #visuals .cs-button-solid:hover:before {
       width: 100%;
     }
   }
   /* Tablet - 768px */
   @media only screen and (min-width: 48rem) {
-    #gallery-2442 {
+    #visuals {
       /* we create the mosaic pattern by using position: absolute; on all picture-wrappers, and use font-size scaling to keep everything in arrangement */
     }
-    #gallery-2442 .cs-image-group {
+    #visuals .cs-image-group {
       font-size: min(1.2vw, 1rem);
       width: 80em;
       height: 134em;
       position: relative;
     }
-    #gallery-2442 .cs-picture-wrapper {
+    #visuals .cs-picture-wrapper {
       position: absolute;
     }
-    #gallery-2442 .cs-picture-wrapper-1 {
+    #visuals .cs-picture-wrapper-1 {
       width: 25.8125em;
       height: 48.125em;
       top: 0;
       left: 0;
     }
-    #gallery-2442 .cs-picture-wrapper-2 {
+    #visuals .cs-picture-wrapper-2 {
       width: 27.125em;
       height: 29.875em;
       top: 6.25em;
       left: 29.8125em;
     }
-    #gallery-2442 .cs-picture-wrapper-3 {
+    #visuals .cs-picture-wrapper-3 {
       width: 19.0625em;
       height: 29.875em;
       top: 0;
       right: 0;
     }
-    #gallery-2442 .cs-picture-wrapper-4 {
+    #visuals .cs-picture-wrapper-4 {
       width: 39.375em;
       height: 41.75em;
       top: 52.125em;
       left: 0;
     }
-    #gallery-2442 .cs-picture-wrapper-5 {
+    #visuals .cs-picture-wrapper-5 {
       width: 36.625em;
       height: 48.125em;
       top: 40.125em;
       right: 0;
     }
-    #gallery-2442 .cs-picture-wrapper-6 {
+    #visuals .cs-picture-wrapper-6 {
       width: 19.0625em;
       height: 36.125em;
       bottom: 0;
       left: 0;
     }
-    #gallery-2442 .cs-picture-wrapper-7 {
+    #visuals .cs-picture-wrapper-7 {
       width: 27.125em;
       height: 19.875em;
       bottom: 12em;
       left: 23.0625em;
     }
-    #gallery-2442 .cs-picture-wrapper-8 {
+    #visuals .cs-picture-wrapper-8 {
       width: 25.8125em;
       height: 41.75em;
       right: 0;
       bottom: 0;
     }
-    #gallery-2442 .cs-picture {
+    #visuals .cs-picture {
       width: 100%;
       height: 100%;
     }
-    #gallery-2442 .cs-picture img {
+    #visuals .cs-picture img {
       width: 100%;
       height: 100%;
     }
   }
                                   
+  #connect {
+    text-align: center;
+  }
